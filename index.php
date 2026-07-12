@@ -1,4 +1,4 @@
-<?php include('layouts/header.php'); ?>
+<?php include 'layouts/header.php'; ?>
 
 <!-- O container principal já está centralizado pelo CSS do body -->
 <div class="container">
