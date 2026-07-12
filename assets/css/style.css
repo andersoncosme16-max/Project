@@ -1,0 +1,58 @@
+body {
+    background-color: #0b111d;
+    background-image: 
+       
+        radial-gradient(1px 1px at 20px 30px, #fff, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 40px 70px, #fff, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0,0,0,0)),
+        radial-gradient(2px 2px at 90px 40px, #fff, rgba(0,0,0,0)),
+        radial-gradient(1px 1px at 130px 80px, #fff, rgba(0,0,0,0)),
+        linear-gradient(to bottom, #141e30, #243b55);
+    
+    background-size: 100px 100px, 100px 100px, 300px 300px, 250px 250px, 210px 210px, 100% 100%;
+    background-repeat: repeat; 
+    
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-control {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    color: white !important;
+    backdrop-filter: blur(5px);
+}
+
+/* Garante que o ícone do calendário no Chrome/Edge fique visível (branco) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* Efeito de Vidro (Glassmorphism) para o Card */
+.card {
+    background: rgba(255, 255, 255, 0.1) !important; 
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: white !important; 
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); 
+}
+
+.card:hover {
+    transform: scale(1.02); 
+}
+
+
+/* Ajuste para o texto dentro do card ser legível */
+.card-header, .card-body, .card-footer {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* Estilo para o botão de voltar dentro do vidro */
+.btn-primary, .btn-outline-primary {
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+}

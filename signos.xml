@@ -1,0 +1,76 @@
+<?xml version="1.0"?> 
+    <signos> 
+        <signo> 
+            <datainicio>21/03</datainicio> 
+            <datafim>19/04</datafim> 
+            <signoNome>Áries</signoNome>
+            <descricao>Áries é o primeiro signo do zodíaco, regido por Marte. Pessoas de Áries são conhecidas por sua energia, coragem e determinação. São líderes natos, gostam de desafios e têm uma personalidade forte. No entanto, podem ser impulsivos e impacientes.</descricao>
+        </signo>
+        <signo> 
+            <datainicio>20/04</datainicio> 
+            <datafim>20/05</datafim> 
+            <signoNome>Touro</signoNome>
+            <descricao>Touro é o segundo signo do zodíaco, regido por Vênus. Pessoas de Touro são conhecidas por sua estabilidade, paciência e determinação. São leais, confiáveis e valorizam a segurança. No entanto, podem ser teimosos e possessivos.</descricao>
+        </signo>
+        <signo>
+            <datainicio>21/05</datainicio> 
+            <datafim>20/06</datafim> 
+            <signoNome>Gêmeos</signoNome>
+            <descricao>Gêmeos é o terceiro signo do zodíaco, regido por Mercúrio. Pessoas de Gêmeos são conhecidas por sua versatilidade, curiosidade e habilidade de comunicação. São sociáveis, inteligentes e adaptáveis. No entanto, podem ser indecisos e superficiais.</descricao>
+        </signo>
+        <signo>
+            <datainicio>21/06</datainicio> 
+            <datafim>22/07</datafim> 
+            <signoNome>Câncer</signoNome>
+            <descricao>Câncer é o quarto signo do zodíaco, regido pela Lua. Pessoas de Câncer são conhecidas por sua sensibilidade, empatia e intuição. São protetores, leais e valorizam a família. No entanto, podem ser carentes e manipuladores.</descricao>
+        </signo>
+        <signo>
+            <datainicio>23/07</datainicio> 
+            <datafim>22/08</datafim> 
+            <signoNome>Leão</signoNome>
+            <descricao>Leão é o quinto signo do zodíaco, regido pelo Sol. Pessoas de Leão são conhecidas por sua confiança, generosidade e criatividade. São líderes natos, gostam de ser o centro das atenções e têm uma personalidade magnética. No entanto, podem ser arrogantes e teimosos.</descricao>
+        </signo>
+        <signo>
+            <datainicio>23/08</datainicio> 
+            <datafim>22/09</datafim> 
+            <signoNome>Virgem</signoNome>
+            <descricao>Virgem é o sexto signo do zodíaco, regido por Mercúrio. Pessoas de Virgem são conhecidas por sua atenção aos detalhes, organização e praticidade. São analíticas, confiáveis e valorizam a perfeição. No entanto, podem ser críticas e excessivamente preocupadas.</descricao>   
+        </signo>
+        <signo>
+            <datainicio>23/09</datainicio> 
+            <datafim>22/10</datafim> 
+            <signoNome>Libra</signoNome>
+            <descricao>Libra é o sétimo signo do zodíaco, regido por Vênus. Pessoas de Libra são conhecidas por sua diplomacia, charme e senso de justiça. São sociáveis, equilibradas e valorizam a harmonia. No entanto, podem ser indecisas e superficiais.</descricao>  
+        </signo>
+        <signo>
+            <datainicio>23/10</datainicio> 
+            <datafim>21/11</datafim> 
+            <signoNome>Escorpião</signoNome>
+            <descricao>Escorpião é o oitavo signo do zodíaco, regido por Plutão. Pessoas de Escorpião são conhecidas por sua intensidade, paixão e mistério. São leais, determinados e têm uma personalidade magnética. No entanto, podem ser ciumentos e vingativos.</descricao>
+        </signo>
+        <signo>
+            <datainicio>22/11</datainicio> 
+            <datafim>21/12</datafim> 
+            <signoNome>Sagitário</signoNome>
+            <descricao>Sagitário é o nono signo do zodíaco, regido por Júpiter. Pessoas de Sagitário são conhecidas por sua aventura, otimismo e amor pela liberdade. São entusiastas, generosos e têm uma personalidade expansiva. No entanto, podem ser imprudentes e irresponsáveis.</descricao>
+        </signo>
+        <signo>
+            <datainicio>22/12</datainicio> 
+            <datafim>19/01</datafim> 
+            <signoNome>Capricórnio</signoNome>
+            <descricao>Capricórnio é o décimo signo do zodíaco, regido por Saturno. Pessoas de Capricórnio são conhecidas por sua ambição, disciplina e responsabilidade. São trabalhadores, confiáveis e valorizam a estabilidade. No entanto, podem ser pessimistas e rígidos.</descricao>
+        </signo>
+        <signo>
+            <datainicio>20/01</datainicio> 
+            <datafim>18/02</datafim> 
+            <signoNome>Aquário</signoNome>
+            <descricao>Aquário é o décimo primeiro signo do zodíaco, regido por Urano. Pessoas de Aquário são conhecidas por sua originalidade, independência e visão futurista. São inovadores, humanitários e têm uma personalidade excêntrica. No entanto, podem ser imprevisíveis e distantes.</descricao>
+        </signo>
+        <signo>
+            <datainicio>19/02</datainicio> 
+            <datafim>20/03</datafim> 
+            <signoNome>Peixes</signoNome>
+            <descricao>Peixes é o décimo segundo signo do zodíaco, regido por Netuno. Pessoas de Peixes são conhecidas por sua sensibilidade, empatia e imaginação. São compassivos, artísticos e têm uma personalidade sonhadora. No entanto, podem ser escapistas e indecisos.</descricao>
+        </signo>
+    </signos>
+    
